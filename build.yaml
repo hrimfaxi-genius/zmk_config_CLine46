@@ -21,6 +21,8 @@ include:
  - board: seeeduino_xiao_ble
    shield: CLine46_R rgbled_adapter
    snippet: studio-rpc-usb-uart
+   # ChiraKey: input-streamが使う新しいZMKの関数名を、v0.3の関数名に読み替える
+   cmake-args: -DEXTRA_CFLAGS=-Dzmk_endpoint_get_selected=zmk_endpoints_selected
  - board: seeeduino_xiao_ble
    shield: CLine46_L rgbled_adapter
  - board: seeeduino_xiao_ble
