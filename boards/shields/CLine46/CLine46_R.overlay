@@ -61,6 +61,16 @@
     };
 };
 
+// トラックボールの既定値（DYA Studioで保存した値がある場合はそちらが優先）
+&mouse_runtime_input_processor {
+    scale-multiplier = <6>;                     //カーソル速度 1.2倍 (6/5)
+    scale-divisor = <5>;
+    temp-layer-enabled;                         //オートマウスレイヤー
+    temp-layer = <6>;
+    temp-layer-activation-delay-ms = <50>;
+    temp-layer-deactivation-delay-ms = <500>;
+};
+
 // Overrides for the input listener node
 &trackball_listener {
     status = "okay";
