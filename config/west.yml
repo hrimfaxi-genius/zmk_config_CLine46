@@ -8,6 +8,8 @@ manifest:
       url-base: https://github.com/caksoylar
     - name: takamaru-fpv  # <-- Battery level smoothing
       url-base: https://github.com/takamaru-fpv
+    - name: 4mplelab  # <-- ChiraKey
+      url-base: https://github.com/4mplelab
 
   projects:
     # ZMK: DYA Studio 用カスタム RPC サブシステム付き cormoran fork
@@ -38,5 +40,9 @@ manifest:
     - name: zmk-rgbled-widget
       remote: caksoylar
       revision: v0.3-branch
+    # ChiraKey: レイヤー・押下キーの通知
+    - name: zmk-feature-input-stream
+      remote: 4mplelab
+      revision: b2d46c4fa4b34b39421c8335c52ce41853b64a11
   self:
     path: config
